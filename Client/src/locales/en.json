@@ -1,0 +1,280 @@
+{
+  "LOGIN": {
+    "WELCOME": "Login to your account",
+    "TEXT": "Sign in to continue",
+    "EMAIL": "Email",
+    "PASSWORD": "Password",
+    "REMEMBER_ME": "Remember Me",
+    "FORGOT_PASSWORD": "Forgot Password?",
+    "SIGN_IN": "Sign In",
+    "DONT_HAVE_ACCOUNT": "Don't have an account?",
+    "REGISTER": "Register",
+    "PLACEHOLDER": {
+      "EMAIL": "Ex: z@financial.com",
+      "PASSWORD": "Enter your password"
+    },
+    "COPYRIGHT_TEXT" :"© 2025 Financial App. All rights reserved."
+  },
+  "REGISTER": {
+    "WELCOME": "Create a New Account",
+    "TEXT": "Enter the details below to create your account",
+    "FULL_NAME": "Full Name",
+    "EMAIL": "Email",
+    "PASSWORD": "Password",
+    "AGREE_TEXT": "By continuing, you agree to",
+    "TERMS_AND_CONDITION": "Terms and Conditions",
+    "SIGN_UP": "Sign Up",
+    "ALREADY_HAVE_ACCOUNT": "Already have an account?",
+    "LOGIN": "Login",
+    "PLACEHOLDER": {
+      "NAME": "Ex: John Doe",
+      "EMAIL": "Ex: johndoe@financial.com",
+      "PASSWORD": "Enter your password"
+    },
+    "COPYRIGHT_TEXT" :"© 2025 Financial App. All rights reserved."
+  },
+  "AUTH": {
+    "CHECK_MAIL_TITLE": "Check Your Mail",
+    "CHECK_MAIL_BODY1": "We have sent a verification email to ",
+    "CHECK_MAIL_BODY2": ". Please check your inbox and follow the instructions to verify your email.",
+    "EMAIL_VERIFIED_TITLE": "Email Verified",
+    "EMAIL_VERIFIED_BODY1": "Your email ",
+    "EMAIL_VERIFIED_BODY2": " has been successfully verified.",
+    "EMAIL_VERIFYING": "Email Verifying...",
+    "EMAIL_VERIFIED": "Email Verified",
+    "EMAIL_ALREADY_VERIFIED": "Email Already Verified",
+    "DIDNT_GET_MAIL": "Didn't receive the email?",
+    "SEND_AGAIN": "Send Again",
+    "CONTINUE": "Continue",
+    "DASHBOARD": "Dashboard",
+    "COPYRIGHT_TEXT": "© 2025 Financial App. All rights reserved.",
+    "GET_HELP": "Get Help"
+  },
+  "SIDEBAR": {
+    "DASHBOARD": "Dashboard",
+    "BUDGET": "Budget",
+    "COLLABORATIONS": "Collaborations",
+    "TRANSACTIONS": "Transactions",
+    "RECIPIENTS": "Recipients",
+    "INTEGRATION": "Integration",
+    "SETTINGS": "Settings",
+    "GET_HELP": "Get Help",
+    "LOGOUT": "Logout"
+  },
+  "DASHBOARD": {
+    "TITLE": "Your Financial Dashboard",
+    "WELCOME": "Welcome back, {{name}}!",
+    "INTERVAL": {
+      "YEAR": "12 M",
+      "MONTH": "1 M",
+      "WEEK": "7 D",
+      "DAY": "24 H"
+    },
+    "ALL_ACCOUNTS": "All Accounts",
+    "SELECT_CURRENCY": "Select Currency",
+    "BUDGET_SPENDING": "Budget Spending",
+    "NEWS": "Latest News",
+    "RECENT_TRANSACTIONS": "Recent Transactions",
+    "HEALTH_RECOMMENDATIONS": "Financial Health & Recommendations",
+    "MY_TRANSACTIONS": "My Transactions",
+    "MY_CATEGORY": "My Category"
+  },
+  "BALANCE_CARD": {
+    "TITLE": "My Balance",
+    "INCOME": "Income",
+    "EXPENSE": "Expense",
+    "CHANGE": "{{percentage}}% {{direction}} from last {{interval}}"
+  },
+  "BUDGET": {
+    "TITLE": "Budgets",
+    "DESCRIPTION": "Efficiently organize, monitor and manage all your budgets",
+    "ADD_BUDGET": "Add Budget",
+    "DELETE_BUDGET_WARNING": "Select Budget to Delete!!",
+    "EDIT_BUDGET_WARNING": "Select Budget to Edit!!",
+    "ALL_ACCOUNTS": "All Accounts",
+    "SELECT_CURRENCY": "Select Currency"
+  },
+  "BUDGET_CARD": {
+    "ACCOUNT": "Account",
+    "SPENT": "Spent",
+    "REMAINING": "Remaining",
+    "BUDGET_USED": "{{percentage}}% of budget used"
+  },
+  "ADD_BUDGET": {
+    "TITLE": "Add New Budget",
+    "NAME": "Name",
+    "AMOUNT": "Amount",
+    "CURRENCY": "Currency",
+    "ACCOUNT": "Account",
+    "CATEGORY": "Category",
+    "SELECT_ACCOUNT": "Select an account",
+    "CONFIRM": "Confirm",
+    "PLACEHOLDER_NAME": "Ex: Household",
+    "PLACEHOLDER_AMOUNT": "Ex: 9000",
+    "ERROR_NAME_REQUIRED": "Name is required",
+    "ERROR_AMOUNT_REQUIRED": "Amount is required",
+    "ERROR_ACCOUNT_REQUIRED": "Account is required",
+    "ERROR_CATEGORY_REQUIRED": "Category is required"
+  },
+  "EDIT_BUDGET": {
+    "TITLE": "Edit Budget",
+    "NAME": "Name",
+    "AMOUNT": "Amount",
+    "CURRENCY": "Currency",
+    "ACCOUNT": "Account",
+    "CATEGORY": "Category",
+    "SELECT_ACCOUNT": "Select an account",
+    "UPDATE": "Update",
+    "SUCCESS_MESSAGE": "Budget successfully updated!",
+    "NAME_REQUIRED": "Name is required",
+    "AMOUNT_REQUIRED": "Amount is required",
+    "AMOUNT_MIN": "Amount must be at least 0.01",
+    "ACCOUNT_REQUIRED": "Account is required",
+    "CATEGORY_REQUIRED": "Category is required"
+  },
+  "DELETE_BUDGET": {
+    "TITLE": "Warning",
+    "MESSAGE": "Are you sure you want to delete this budget?",
+    "DELETE_BUTTON": "DELETE",
+    "CANCEL_BUTTON": "CANCEL",
+    "SUCCESS_MESSAGE": "Budget deleted successfully!",
+    "FAIL_MESSAGE": "Failed to delete budget"
+  },
+  "RECIPIENTS": {
+    "TITLE": "Recipients",
+    "DESCRIPTION": "Efficiently organize and keep track of your incoming receipts for hassle-free financial management",
+    "SEARCH_PLACEHOLDER": "Search",
+    "ADD_RECIPIENT_PLACEHOLDER": "Add a Recipient",
+    "ADD_BANK_BUTTON": "Add Your Bank Account",
+    "YOUR_ACCOUNTS": "Your accounts",
+    "ADD_ACCOUNT": "Add",
+    "NO_ACCOUNTS_MESSAGE": "Add one of your bank accounts"
+  },
+  "ADD_ACCOUNT": {
+    "TITLE": "Add Your Bank Account",
+    "CURRENCY": "Currency",
+    "ACCOUNT_BALANCE": "Account Balance",
+    "ACCOUNT_TYPE": "Account Type",
+    "CONFIRM": "Confirm",
+    "ADD_CUSTOM_ACCOUNT_TYPE":"Add your custom account type",
+    "REQUIRED_FIELD": "This field is required",
+    "ERROR_SELECT_ALL_FIELDS": "Please select all required fields"
+  },
+  "COLLABORATION": {
+    "TITLE": "Collaborations",
+    "DESCRIPTION": "Collaborate with users and manage expenses",
+    "ADD_GROUP": "Add Group"
+  },
+  "ADD_COLLABORATION": {
+    "ADD_GROUP": "Add Group",
+    "GROUP_NAME": "Group Name",
+    "GROUP_NAME_PLACEHOLDER": "Ex: MERN",
+    "GROUP_NAME_REQUIRED": "Group name is required",
+    "CREATE": "Create"
+  },
+  "COLLABORATION_CARD": {
+    "CREATED_BY": "Created by",
+    "GROUP_MEMBERS": "Group Members",
+    "ADD_THRESHOLD": "Add Threshold",
+    "VIEW_THRESHOLD": "View Threshold",
+    "ADD_MEMBERS": "Add Members",
+    "THRESHOLDS_FOR": "Thresholds for",
+    "NO_THRESHOLDS_SET": "No thresholds set."
+  },
+  "ADD_THRESHOLD": {
+    "ADD_GROUP": "Add Group",
+    "GROUP_NAME": "Group Name",
+    "CREATED_BY": "Created By",
+    "CREATE": "Create",
+    "ADD_THRESHOLD": "Add Threshold",
+    "VIEW_THRESHOLD": "View Threshold",
+    "ADD_MEMBERS": "Add Members",
+    "THRESHOLDS_FOR": "Thresholds For {{name}}",
+    "ADD_CATEGORY": "Select Category",
+    "ADD_CURRENCY": "Select Currency",
+    "ADD_AMOUNT": "Add Amount",
+    "NO_THRESHOLDS_SET": "No thresholds set.",
+    "CANCEL": "Cancel",
+    "ADD": "Add",
+    "ACCOUNT_REQUIRED": "Account is required",
+    "CATEGORY_REQUIRED": "Category is required",
+    "CURRENCY_REQUIRED": "Currency is required"
+  },
+  "ADD_MEMBERS": {
+    "ADD": "Add",
+    "CANCEL": "Cancel",
+    "ADD_MEMBERS": "Add Members",
+    "ADDING": "Adding..."
+  },
+  "REQUESTS": {
+    "APPROVAL_REQUESTS": "Approval Requests",
+    "ALL_REQUESTS": "All Requests",
+    "PENDING": "Pending",
+    "APPROVED": "Approved",
+    "REJECTED": "Rejected",
+    "NO_REQUESTS_FOUND": "No requests found."
+  },
+  "TRANSACTIONS": {
+    "TITLE": "Transactions",
+    "DESCRIPTION": "Efficiently organize and keep track of your incoming receipts for hassle-free financial management",
+    "ADD_TRANSACTION": "Add Your Transaction",
+    "ALL_ACCOUNTS": "All Accounts",
+    "MANAGE_TRANSACTIONS": "Monitor and manage transactions across all your Accounts.",
+    "SELECT_DATE_RANGE": "Select date range",
+    "EXPORT": "Export",
+    "TRANSACTION": "Transaction",
+    "AMOUNT": "Amount",
+    "CURRENCY": "Currency",
+    "DATE": "Date",
+    "DESCRIPTION_TEXT": "Description",
+    "CATEGORY": "Category",
+    "ACCOUNT": "Account",
+    "INCOME": "Income",
+    "EXPENSE": "Expense",
+    "ALL": "All",
+    "SEARCH_TRANSACTION": "Search Transaction",
+    "SELECT_COLUMNS": "Select Columns",
+    "DELETE_TRANSACTION": "Delete Transaction",
+    "EDIT_TRANSACTION": "Edit Transaction",
+    "PAGE": "Page",
+    "OF": "of",
+    "PER_PAGE": "Per Page"
+  },
+  "ADD_TRANSACTION": {
+    "ADD_NEW_TRANSACTION": "Add New Transaction",
+    "TO": "To",
+    "SELECT_USER": "Select a user",
+    "AMOUNT": "Amount",
+    "TRANSACTION_TYPE": "Transaction Type",
+    "INCOME": "Income",
+    "EXPENSE": "Expense",
+    "CURRENCY": "Currency",
+    "DESCRIPTION": "Description",
+    "ACCOUNT": "Account",
+    "SELECT_ACCOUNT": "Select an account",
+    "CATEGORY": "Category",
+    "DATE": "Date",
+    "CONFIRM": "Confirm"
+  },
+  "EDIT_TRANSACTION": {
+    "EDIT_TRANSACTION": "Edit Transaction",
+    "TO": "To",
+    "SELECT_USER": "Select a user",
+    "AMOUNT": "Amount",
+    "TRANSACTION_TYPE": "Transaction Type",
+    "INCOME": "Income",
+    "EXPENSE": "Expense",
+    "DESCRIPTION": "Description",
+    "CATEGORY": "Category",
+    "DATE": "Date",
+    "CONFIRM": "Confirm"
+  },
+  "DELETE_TRANSACTION": {
+    "WARNING": "Warning",
+    "DELETE_CONFIRMATION": "Are You Sure You Want To Delete this transaction?",
+    "DELETE": "DELETE",
+    "CANCEL": "CANCEL",
+    "SUCCESS": "Success",
+    "DELETE_FAILED": "Failed to Delete"
+  }
+}

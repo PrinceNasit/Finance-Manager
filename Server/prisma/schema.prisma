@@ -1,0 +1,175 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id               Int               @id @default(autoincrement())
+  email            String            @unique
+  password         String
+  name             String?
+  createdAt        DateTime          @default(now())
+  isVerified       Boolean
+  budget           Budget[]
+  accounts         Account[]
+  transactionsFrom Transaction[]     @relation("TransactionFrom")
+  transactionsTo   Transaction[]     @relation("TransactionTo")
+  familiesCreated  Family[]
+  familyMembers    FamilyMember[]
+  expenseApprovals ExpenseApproval[]
+  ExpenseApproval  ExpenseApproval[] @relation("ApprovalUser")
+
+  ExpenseLimit ExpenseLimit[]
+
+  ExpenseRequestUser ExpenseRequest[] @relation("ExpenseRequestUser")
+
+  ExpenseRequestApprover ExpenseRequest[] @relation("ExpenseRequestApprover")
+
+  Notification Notification[]
+}
+
+model Account {
+  id           Int           @id @default(autoincrement())
+  userId       Int
+  accountType  String
+  balance      Decimal       @db.Decimal(10, 2)
+  currency     String        @db.VarChar(10)
+  user         User          @relation(fields: [userId], references: [id])
+  transactions Transaction[]
+  budget       Budget[]
+}
+
+model Budget {
+  id        Int     @id @default(autoincrement())
+  name      String
+  userId    Int
+  accountId Int
+  amount    Int
+  category  String
+  currency  String
+  user      User    @relation(fields: [userId], references: [id])
+  account   Account @relation(fields: [accountId], references: [id])
+
+  @@unique([userId,accountId,category])
+}
+
+model Transaction {
+  id               Int               @id @default(autoincrement())
+  from             Int
+  to               Int
+  amount           Decimal           @db.Decimal(10, 2)
+  type             String
+  status           ApprovalStatus    @default(pending)
+  description      String
+  currency         String            @default("USD") @db.VarChar(10)
+  accountId        Int
+  account          Account           @relation(fields: [accountId], references: [id])
+  category         String
+  date             DateTime          @default(now())
+  expenseApprovals ExpenseApproval[]
+
+  fromUser User @relation("TransactionFrom", fields: [from], references: [id])
+  toUser   User @relation("TransactionTo", fields: [to], references: [id])
+
+  ExpenseRequest ExpenseRequest[]
+}
+
+model Family {
+  id            Int            @id @default(autoincrement())
+  name          String
+  createdBy     Int
+  createdAt     DateTime       @default(now())
+  created_by    User           @relation(fields: [createdBy], references: [id])
+  familyMembers FamilyMember[]
+
+  ExpenseLimit ExpenseLimit[]
+}
+
+model FamilyMember {
+  id        Int            @id @default(autoincrement())
+  familyId  Int
+  userId    Int
+  status    ApprovalStatus @default(pending)
+  role      MemberRole
+  invitedAt DateTime       @default(now())
+  family    Family         @relation(fields: [familyId], references: [id])
+  user      User           @relation(fields: [userId], references: [id])
+
+  @@unique([familyId, userId])
+}
+
+model ExpenseLimit {
+  id       Int    @id @default(autoincrement())
+  userId   Int
+  familyId Int
+  amount   Int
+  category String
+  currency String
+  user     User   @relation(fields: [userId], references: [id])
+  family   Family @relation(fields: [familyId], references: [id])
+}
+
+model ExpenseRequest {
+  id            Int            @id @default(autoincrement())
+  userId        Int
+  ApproverId    Int
+  transactionId Int
+  reason        String?
+  status        ApprovalStatus @default(pending)
+
+  user        User        @relation("ExpenseRequestUser", fields: [userId], references: [id])
+  approver    User        @relation("ExpenseRequestApprover", fields: [ApproverId], references: [id])
+  transaction Transaction @relation(fields: [transactionId], references: [id])
+  createdAt   DateTime    @default(now())
+}
+
+model ExpenseApproval {
+  id              Int            @id @default(autoincrement())
+  userId          Int
+  transactionId   Int
+  status          ApprovalStatus
+  approvedBy      Int? // Nullable
+  approvalDate    DateTime? // Nullable
+  rejectionReason String? // Nullable
+  user            User           @relation(fields: [userId], references: [id])
+  transaction     Transaction    @relation(fields: [transactionId], references: [id])
+  approved_by     User?          @relation("ApprovalUser", fields: [approvedBy], references: [id])
+}
+
+model Notification {
+  id        Int      @id @default(autoincrement())
+  userId    Int
+  message   String
+  isRead    Boolean  @default(false)
+  type      String
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id])
+}
+
+enum AccountType {
+  bank
+  credit_card
+  investment
+}
+
+enum TransactionCategory {
+  food
+  rent
+  salary
+  // Add more categories if needed
+}
+
+enum MemberRole {
+  admin
+  member
+}
+
+enum ApprovalStatus {
+  pending
+  approved
+  rejected
+}

@@ -1,0 +1,281 @@
+{
+  "LOGIN": {
+    "WELCOME": "अपने खाते में लॉगिन करें",
+    "TEXT": "जारी रखने के लिए साइन इन करें",
+    "EMAIL": "ईमेल",
+    "PASSWORD": "पासवर्ड",
+    "REMEMBER_ME": "मुझे याद रखें",
+    "FORGOT_PASSWORD": "पासवर्ड भूल गए?",
+    "SIGN_IN": "साइन इन करें",
+    "DONT_HAVE_ACCOUNT": "खाता नहीं है?",
+    "REGISTER": "रजिस्टर करें",
+    "PLACEHOLDER": {
+      "EMAIL": "उदा: z@financial.com",
+      "PASSWORD": "अपना पासवर्ड दर्ज करें"
+    },
+    "COPYRIGHT_TEXT": "© 2025 वित्तीय ऐप। सभी अधिकार सुरक्षित।"
+  },
+  "REGISTER": {
+    "WELCOME": "नया खाता बनाएं",
+    "TEXT": "अपना खाता बनाने के लिए नीचे विवरण दर्ज करें",
+    "FULL_NAME": "पूरा नाम",
+    "EMAIL": "ईमेल",
+    "PASSWORD": "पासवर्ड",
+    "AGREE_TEXT": "जारी रखने के लिए, आप सहमत हैं",
+    "TERMS_AND_CONDITION": "नियम और शर्तें",
+    "SIGN_UP": "साइन अप करें",
+    "ALREADY_HAVE_ACCOUNT": "पहले से खाता है?",
+    "LOGIN": "लॉगिन करें",
+    "PLACEHOLDER": {
+      "NAME": "उदा: जॉन डो",
+      "EMAIL": "उदा: johndoe@financial.com",
+      "PASSWORD": "अपना पासवर्ड दर्ज करें"
+    }
+  },
+  "AUTH": {
+    "CHECK_MAIL_TITLE": "अपना मेल देखें",
+    "CHECK_MAIL_BODY1": "हमने एक सत्यापन मेल भेजा है ",
+    "CHECK_MAIL_BODY2": ". कृपया अपना इनबॉक्स देखें और अपना ईमेल सत्यापित करने के लिए निर्देशों का पालन करें।",
+    "EMAIL_VERIFIED_TITLE": "ईमेल सत्यापित",
+    "EMAIL_VERIFIED_BODY1": "आपका ईमेल ",
+    "EMAIL_VERIFIED_BODY2": " सफलतापूर्वक सत्यापित हो गया है।",
+    "EMAIL_ALREADY_VERIFIED": "ईमेल पहले से ही सत्यापित है",
+    "DIDNT_GET_MAIL": "मेल नहीं मिला?",
+    "SEND_AGAIN": "फिर से भेजें",
+    "CONTINUE": "जारी रखें",
+    "DASHBOARD": "डैशबोर्ड",
+    "COPYRIGHT_TEXT": "© 2025 वित्तीय ऐप। सभी अधिकार सुरक्षित।",
+    "GET_HELP": "मदद लें",
+    "EMAIL_VERIFYING": "ईमेल सत्यापन जारी...",
+    "EMAIL_VERIFIED": "ईमेल सत्यापित"
+  },
+  "SIDEBAR": {
+    "DASHBOARD": "डैशबोर्ड",
+    "BUDGET": "बजट",
+    "COLLABORATIONS": "सहयोग",
+    "TRANSACTIONS": "लेन-देन",
+    "RECIPIENTS": "प्राप्तकर्ता",
+    "INTEGRATION": "एकीकरण",
+    "SETTINGS": "सेटिंग्स",
+    "GET_HELP": "मदद लें",
+    "LOGOUT": "लॉग आउट"
+  },
+  "DASHBOARD": {
+    "TITLE": "आपका वित्तीय डैशबोर्ड",
+    "WELCOME": "फिर से स्वागत है, {{name}}!",
+    "INTERVAL": {
+      "YEAR": "12 माह",
+      "MONTH": "1 माह",
+      "WEEK": "7 दिन",
+      "DAY": "24 घंटे"
+    },
+    "ALL_ACCOUNTS": "सभी खाते",
+    "SELECT_CURRENCY": "मुद्रा चुनें",
+    "BUDGET_SPENDING": "बजट खर्च",
+    "NEWS": "नवीनतम समाचार",
+    "RECENT_TRANSACTIONS": "हाल के लेनदेन",
+    "HEALTH_RECOMMENDATIONS": "वित्तीय स्वास्थ्य स्कोर और सिफारिशें",
+    "MY_TRANSACTIONS": "मेरे लेनदेन",
+    "MY_CATEGORY": "मेरी श्रेणी"
+  },
+  "BALANCE_CARD": {
+    "TITLE": "मेरा बैलेंस",
+    "INCOME": "आय",
+    "EXPENSE": "व्यय",
+    "CHANGE": "{{percentage}}% {{direction}} पिछले {{interval}} से"
+  },
+  "BUDGET": {
+    "TITLE": "बजट",
+    "DESCRIPTION": "सभी बजट को कुशलता से व्यवस्थित करें, निगरानी करें और प्रबंधित करें",
+    "ADD_BUDGET": "बजट जोड़ें",
+    "DELETE_BUDGET_WARNING": "हटाने के लिए बजट चुनें!!",
+    "EDIT_BUDGET_WARNING": "संपादित करने के लिए बजट चुनें!!",
+    "ALL_ACCOUNTS": "सभी खाते",
+    "SELECT_CURRENCY": "मुद्रा चुनें"
+  },
+  "BUDGET_CARD": {
+    "ACCOUNT": "खाता",
+    "SPENT": "खर्च",
+    "REMAINING": "बचा हुआ",
+    "BUDGET_USED": "{{percentage}}% बजट उपयोग किया गया"
+  },
+  "ADD_BUDGET": {
+    "TITLE": "नया बजट जोड़ें",
+    "NAME": "नाम",
+    "AMOUNT": "राशि",
+    "CURRENCY": "मुद्रा",
+    "ACCOUNT": "खाता",
+    "CATEGORY": "श्रेणी",
+    "SELECT_ACCOUNT": "एक खाता चुनें",
+    "CONFIRM": "पुष्टि करें",
+    "PLACEHOLDER_NAME": "उदा: घरेलू",
+    "PLACEHOLDER_AMOUNT": "उदा: 9000",
+    "ERROR_NAME_REQUIRED": "नाम आवश्यक है",
+    "ERROR_AMOUNT_REQUIRED": "राशि आवश्यक है",
+    "ERROR_ACCOUNT_REQUIRED": "खाता आवश्यक है",
+    "ERROR_CATEGORY_REQUIRED": "श्रेणी आवश्यक है"
+  },
+  "EDIT_BUDGET": {
+    "TITLE": "बजट संपादित करें",
+    "NAME": "नाम",
+    "AMOUNT": "राशि",
+    "CURRENCY": "मुद्रा",
+    "ACCOUNT": "खाता",
+    "CATEGORY": "श्रेणी",
+    "UPDATE": "अपडेट करें",
+    "SUCCESS_MESSAGE": "बजट सफलतापूर्वक अपडेट किया गया!",
+    "NAME_REQUIRED": "नाम आवश्यक है",
+    "AMOUNT_REQUIRED": "राशि आवश्यक है",
+    "AMOUNT_MIN": "राशि कम से कम 0.01 होनी चाहिए",
+    "ACCOUNT_REQUIRED": "खाता आवश्यक है",
+    "CATEGORY_REQUIRED": "श्रेणी आवश्यक है"
+  },
+  "DELETE_BUDGET": {
+    "TITLE": "चेतावनी",
+    "MESSAGE": "क्या आप वाकई इस बजट को हटाना चाहते हैं?",
+    "DELETE_BUTTON": "हटाएं",
+    "CANCEL_BUTTON": "रद्द करें",
+    "SUCCESS_MESSAGE": "बजट सफलतापूर्वक हटाया गया!",
+    "FAIL_MESSAGE": "बजट हटाने में विफल"
+  },
+  "RECIPIENTS": {
+    "TITLE": "प्राप्तकर्ता",
+    "DESCRIPTION": "सरल वित्तीय प्रबंधन के लिए अपनी आय की रसीदों को व्यवस्थित रूप से ट्रैक करें",
+    "SEARCH_PLACEHOLDER": "खोजें",
+    "ADD_RECIPIENT_PLACEHOLDER": "प्राप्तकर्ता जोड़ें",
+    "ADD_BANK_BUTTON": "अपना बैंक खाता जोड़ें",
+    "YOUR_ACCOUNTS": "आपके खाते",
+    "ADD_ACCOUNT": "जोड़ें",
+    "NO_ACCOUNTS_MESSAGE": "अपने बैंक खातों में से एक जोड़ें"
+  },
+  "ADD_ACCOUNT": {
+    "TITLE": "अपना बैंक खाता जोड़ें",
+    "YOUR_ACCOUNTS": "आपके खाते",
+    "ADD": "जोड़ें",
+    "ADD_BANK_ACCOUNT_TITLE": "अपना बैंक खाता जोड़ें",
+    "CURRENCY": "मुद्रा",
+    "ACCOUNT_BALANCE": "खाते की शेष राशि",
+    "ACCOUNT_TYPE": "खाते का प्रकार",
+    "CONFIRM": "पुष्टि करें",
+    "ADD_CUSTOM_ACCOUNT_TYPE":"अपना कस्टम खाता प्रकार जोड़ें",
+    "REQUIRED_FIELD": "यह फ़ील्ड आवश्यक है",
+    "ERROR_SELECT_ALL_FIELDS": "कृपया सभी आवश्यक फ़ील्ड चुनें"
+  },
+  "COLLABORATION": {
+    "TITLE": "सहयोग",
+    "DESCRIPTION": "उपयोगकर्ताओं के साथ सहयोग करें और खर्चों का प्रबंधन करें",
+    "ADD_GROUP": "समूह जोड़ें"
+  },
+  "ADD_COLLABORATION": {
+    "ADD_GROUP": "समूह जोड़ें",
+    "GROUP_NAME": "समूह का नाम",
+    "GROUP_NAME_PLACEHOLDER": "उदाहरण: MERN",
+    "GROUP_NAME_REQUIRED": "समूह का नाम आवश्यक है",
+    "CREATE": "बनाएँ"
+  },
+  "COLLABORATION_CARD": {
+    "CREATED_BY": "निर्माता",
+    "GROUP_MEMBERS": "समूह सदस्य",
+    "ADD_THRESHOLD": "थ्रेशोल्ड जोड़ें",
+    "VIEW_THRESHOLD": "थ्रेशोल्ड देखें",
+    "ADD_MEMBERS": "सदस्य जोड़ें",
+    "THRESHOLDS_FOR": "के लिए थ्रेशोल्ड",
+    "NO_THRESHOLDS_SET": "कोई थ्रेशोल्ड सेट नहीं किया गया।"
+  },
+  "ADD_THRESHOLD": {
+    "ADD_GROUP": "समूह जोड़ें",
+    "GROUP_NAME": "समूह का नाम",
+    "CREATED_BY": "द्वारा बनाया गया",
+    "CREATE": "बनाएं",
+    "ADD_THRESHOLD": "सीमा जोड़ें",
+    "VIEW_THRESHOLD": "सीमा देखें",
+    "ADD_MEMBERS": "सदस्य जोड़ें",
+    "THRESHOLDS_FOR": "{{name}} के लिए सीमाएँ",
+    "ADD_CATEGORY": "श्रेणी का प्रकार",
+    "ADD_CURRENCY": "मुद्रा का प्रकार",
+    "ADD_AMOUNT": "राशि जोड़ें",
+    "NO_THRESHOLDS_SET": "कोई सीमाएँ निर्धारित नहीं की गई हैं।",
+    "CANCEL": "रद्द करें",
+    "ADD": "जोड़ें",
+    "ACCOUNT_REQUIRED": "राशि आवश्यक है",
+    "CATEGORY_REQUIRED": "श्रेणी आवश्यक है",
+    "CURRENCY_REQUIRED": "मुद्रा आवश्यक है"
+  },
+  "ADD_MEMBERS": {
+    "ADD": "जोड़ें",
+    "CANCEL": "रद्द करें",
+    "ADD_MEMBERS": "सदस्य जोड़ें",
+    "ADDING": "जोड़ रहा है..."
+  },
+  "REQUESTS": {
+    "APPROVAL_REQUESTS": "अनुमोदन अनुरोध",
+    "ALL_REQUESTS": "सभी अनुरोध",
+    "PENDING": "लंबित",
+    "APPROVED": "स्वीकृत",
+    "REJECTED": "अस्वीकृत",
+    "NO_REQUESTS_FOUND": "कोई अनुरोध नहीं मिला।"
+  },
+  "TRANSACTIONS": {
+    "TITLE": "लेन-देन",
+    "DESCRIPTION": "अपने इनकमिंग रसीदों को व्यवस्थित रूप से प्रबंधित करें और आसान वित्तीय प्रबंधन सुनिश्चित करें।",
+    "ADD_TRANSACTION": "अपना लेन-देन जोड़ें",
+    "ALL_ACCOUNTS": "सभी खाते",
+    "MANAGE_TRANSACTIONS": "अपने सभी खातों में लेन-देन की निगरानी और प्रबंधन करें।",
+    "SELECT_DATE_RANGE": "तिथि सीमा चुनें",
+    "EXPORT": "निर्यात करें",
+    "TRANSACTION": "लेन-देन",
+    "AMOUNT": "राशि",
+    "CURRENCY": "मुद्रा",
+    "DATE": "तारीख",
+    "DESCRIPTION_TEXT": "विवरण",
+    "CATEGORY": "श्रेणी",
+    "ACCOUNT": "खाता",
+    "INCOME": "आय",
+    "EXPENSE": "व्यय",
+    "ALL": "सभी",
+    "SEARCH_TRANSACTION": "लेन-देन खोजें",
+    "SELECT_COLUMNS": "स्तंभ चुनें",
+    "DELETE_TRANSACTION": "लेन-देन हटाएं",
+    "EDIT_TRANSACTION": "लेन-देन संपादित करें",
+    "PAGE": "पृष्ठ",
+    "OF": "का",
+    "PER_PAGE": "प्रति पृष्ठ"
+  },
+  "ADD_TRANSACTION": {
+    "ADD_NEW_TRANSACTION": "नया लेनदेन जोड़ें",
+    "TO": "प्राप्तकर्ता",
+    "SELECT_USER": "उपयोगकर्ता चुनें",
+    "AMOUNT": "राशि",
+    "TRANSACTION_TYPE": "लेनदेन प्रकार",
+    "INCOME": "आय",
+    "EXPENSE": "व्यय",
+    "DESCRIPTION": "विवरण",
+    "ACCOUNT": "खाता",
+    "CURRENCY": "मुद्रा",
+    "SELECT_ACCOUNT": "खाता चुनें",
+    "CATEGORY": "श्रेणी",
+    "DATE": "तारीख",
+    "CONFIRM": "पुष्टि करें"
+  },
+  "EDIT_TRANSACTION": {
+    "EDIT_TRANSACTION": "लेन-देन संपादित करें",
+    "TO": "प्राप्तकर्ता",
+    "SELECT_USER": "उपयोगकर्ता चुनें",
+    "AMOUNT": "राशि",
+    "TRANSACTION_TYPE": "लेनदेन प्रकार",
+    "INCOME": "आय",
+    "EXPENSE": "व्यय",
+    "DESCRIPTION": "विवरण",
+    "CATEGORY": "श्रेणी",
+    "DATE": "तारीख",
+    "CONFIRM": "पुष्टि करें"
+  },
+  "DELETE_TRANSACTION": {
+    "WARNING": "चेतावनी",
+    "DELETE_CONFIRMATION": "क्या आप वाकई इस लेन-देन को हटाना चाहते हैं?",
+    "DELETE": "हटाएं",
+    "CANCEL": "रद्द करें",
+    "SUCCESS": "सफलता",
+    "DELETE_FAILED": "हटाने में विफल"
+  }
+}

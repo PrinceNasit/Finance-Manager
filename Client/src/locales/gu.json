@@ -1,0 +1,282 @@
+{
+  "LOGIN": {
+    "WELCOME": "તમારા એકાઉન્ટમાં લૉગિન કરો",
+    "TEXT": "ચાલુ રાખવા માટે સાઇન ઇન કરો",
+    "EMAIL": "ઈમેલ",
+    "PASSWORD": "પાસવર્ડ",
+    "REMEMBER_ME": "મને યાદ રાખો",
+    "FORGOT_PASSWORD": "પાસવર્ડ ભૂલી ગયા?",
+    "SIGN_IN": "સાઇન ઇન",
+    "DONT_HAVE_ACCOUNT": "એકાઉન્ટ નથી?",
+    "REGISTER": "નોંધણી કરો",
+    "PLACEHOLDER": {
+      "EMAIL": "દા.ત. z@financial.com",
+      "PASSWORD": "તમારો પાસવર્ડ દાખલ કરો"
+    },
+    "COPYRIGHT_TEXT": "© 2025 નાણાકીય એપ્લિકેશન. સર્વાધિકાર સુરક્ષિત."
+  },
+  "REGISTER": {
+    "WELCOME": "નવું એકાઉન્ટ બનાવો",
+    "TEXT": "તમારું એકાઉન્ટ બનાવવા માટે નીચેની વિગતો દાખલ કરો",
+    "FULL_NAME": "પૂર્ણ નામ",
+    "EMAIL": "ઇમેલ",
+    "PASSWORD": "પાસવર્ડ",
+    "AGREE_TEXT": "ચાલુ રાખવા માટે, તમે સંમત છો",
+    "TERMS_AND_CONDITION": "શરતો અને નિયમો",
+    "SIGN_UP": "સાઇન અપ કરો",
+    "ALREADY_HAVE_ACCOUNT": "પહેલેથી એકાઉન્ટ છે?",
+    "LOGIN": "લૉગિન કરો",
+    "PLACEHOLDER": {
+      "NAME": "દા.ત. જ્હોન ડો",
+      "EMAIL": "દા.ત. johndoe@financial.com",
+      "PASSWORD": "તમારો પાસવર્ડ દાખલ કરો"
+    }
+  },
+  "AUTH": {
+    "CHECK_MAIL_TITLE": "તમારું મેઈલ તપાસો",
+    "CHECK_MAIL_BODY1": "અમે એક ખાતરી મેલ મોકલ્યો છે ",
+    "CHECK_MAIL_BODY2": ". કૃપા કરીને તમારું ઇનબોક્સ તપાસો અને તમારું ઇમેલ ચકાસવા માટે સૂચનાઓનું પાલન કરો.",
+    "EMAIL_VERIFIED_TITLE": "ઇમેલ ચકાસાયેલ",
+    "EMAIL_VERIFIED_BODY1": "તમારું ઇમેલ ",
+    "EMAIL_VERIFIED_BODY2": " સફળતાપૂર્વક ચકાસાયેલ છે.",
+    "EMAIL_VERIFYING": "ઇમેલ ચકાસી રહ્યું છે...",
+    "EMAIL_ALREADY_VERIFIED": "ઇમેલ પહેલેથી ચકાસાયેલ છે",
+    "DIDNT_GET_MAIL": "મેઇલ મળ્યો નથી?",
+    "SEND_AGAIN": "ફરીથી મોકલો",
+    "CONTINUE": "ચાલુ રાખો",
+    "DASHBOARD": "ડૅશબોર્ડ",
+    "COPYRIGHT_TEXT": "© 2025 નાણાકીય એપ્લિકેશન. સર્વાધિકાર સુરક્ષિત.",
+    "GET_HELP": "મદદ મેળવો",
+    "EMAIL_VERIFIED": "ઇમેલ ચકાસાયેલ"
+  },
+  "SIDEBAR": {
+    "DASHBOARD": "ડૅશબોર્ડ",
+    "BUDGET": "બજેટ",
+    "COLLABORATIONS": "સહયોગ",
+    "TRANSACTIONS": "લેણદેણ",
+    "RECIPIENTS": "પ્રાપ્તકર્તાઓ",
+    "INTEGRATION": "એકીકરણ",
+    "SETTINGS": "સેટિંગ્સ",
+    "GET_HELP": "મદદ મેળવો",
+    "LOGOUT": "લૉગઆઉટ"
+  },
+  "DASHBOARD": {
+    "TITLE": "તમારું નાણાકીય ડૅશબોર્ડ",
+    "WELCOME": "ફરી સ્વાગત છે, {{name}}!",
+    "INTERVAL": {
+      "YEAR": "12 મહિના",
+      "MONTH": "1 મહિનો",
+      "WEEK": "7 દિવસ",
+      "DAY": "24 કલાક"
+    },
+    "ALL_ACCOUNTS": "બધા ખાતાઓ",
+    "SELECT_CURRENCY": "ચલણ પસંદ કરો",
+    "BUDGET_SPENDING": "બજેટ ખર્ચ",
+    "NEWS": "તાજા સમાચાર",
+    "RECENT_TRANSACTIONS": "તાજેતરના વ્યવહારો",
+    "HEALTH_RECOMMENDATIONS": "નાણાકીય આરોગ્ય સ્કોર અને ભલામણો",
+    "MY_TRANSACTIONS": "મારા લેણદેણ",
+    "MY_CATEGORY": "મારી શ્રેણી"
+  },
+  "BALANCE_CARD": {
+    "TITLE": "મારો બેલેન્સ",
+    "INCOME": "આવક",
+    "EXPENSE": "ખર્ચ",
+    "CHANGE": "{{percentage}}% {{direction}} છેલ્લાં {{interval}} થી"
+  },
+  "BUDGET": {
+    "TITLE": "બજેટ",
+    "DESCRIPTION": "તમારા તમામ બજેટને અસરકારક રીતે સંચાલિત, મોનીટર અને વ્યવસ્થિત કરો",
+    "ADD_BUDGET": "બજેટ ઉમેરો",
+    "DELETE_BUDGET_WARNING": "હટાવવા માટે બજેટ પસંદ કરો!!",
+    "EDIT_BUDGET_WARNING": "ફેરફાર કરવા માટે બજેટ પસંદ કરો!!",
+    "ALL_ACCOUNTS": "બધા ખાતા",
+    "SELECT_CURRENCY": "ચલણ પસંદ કરો"
+  },
+  "BUDGET_CARD": {
+    "ACCOUNT": "એકાઉન્ટ",
+    "SPENT": "ખર્ચ",
+    "REMAINING": "બાકી",
+    "BUDGET_USED": "{{percentage}}% બજેટ વપરાયું"
+  },
+  "ADD_BUDGET": {
+    "TITLE": "નવો બજેટ ઉમેરો",
+    "NAME": "નામ",
+    "AMOUNT": "રકમ",
+    "CURRENCY": "ચલણ",
+    "ACCOUNT": "ખાતું",
+    "CATEGORY": "શ્રેણી",
+    "SELECT_ACCOUNT": "ખાતું પસંદ કરો",
+    "CONFIRM": "પુષ્ટિ કરો",
+    "PLACEHOLDER_NAME": "દા.ત.: ઘરગથ્થું",
+    "PLACEHOLDER_AMOUNT": "દા.ત.: 9000",
+    "ERROR_NAME_REQUIRED": "નામ જરૂરી છે",
+    "ERROR_AMOUNT_REQUIRED": "રકમ જરૂરી છે",
+    "ERROR_ACCOUNT_REQUIRED": "ખાતું જરૂરી છે",
+    "ERROR_CATEGORY_REQUIRED": "શ્રેણી જરૂરી છે"
+  },
+  "EDIT_BUDGET": {
+    "TITLE": "Edit Budget",
+    "NAME": "નામ",
+    "AMOUNT": "રકમ",
+    "CURRENCY": "ચલણ",
+    "ACCOUNT": "એકાઉન્ટ",
+    "CATEGORY": "શ્રેણી",
+    "UPDATE": "અપડેટ",
+    "SUCCESS_MESSAGE": "બજેટ સફળતાપૂર્વક અપડેટ થયું!",
+    "NAME_REQUIRED": "નામ જરૂરી છે",
+    "AMOUNT_REQUIRED": "રકમ જરૂરી છે",
+    "AMOUNT_MIN": "રકમ ઓછામાં ઓછી 0.01 હોવી જોઈએ",
+    "ACCOUNT_REQUIRED": "એકાઉન્ટ જરૂરી છે",
+    "CATEGORY_REQUIRED": "શ્રેણી જરૂરી છે"
+  },
+  "DELETE_BUDGET": {
+    "TITLE": "ચેતવણી",
+    "MESSAGE": "શું તમે ખરેખર આ બજેટ કાઢી નાખવા માંગો છો?",
+    "DELETE_BUTTON": "કાઢી નાખો",
+    "CANCEL_BUTTON": "રદ કરો",
+    "SUCCESS_MESSAGE": "બજેટ સફળતાપૂર્વક કાઢી નાખ્યું!",
+    "FAIL_MESSAGE": "બજેટ કાઢી શકાયું નહીં"
+  },
+  "RECIPIENTS": {
+    "TITLE": "પ્રાપ્તકર્તાઓ",
+    "DESCRIPTION": "સગવડભર્યા નાણાકીય વ્યવસ્થાપન માટે તમારા આવકની રસીદો સુસજ્જ અને ટ્રેકમાં રાખો",
+    "SEARCH_PLACEHOLDER": "શોધો",
+    "ADD_RECIPIENT_PLACEHOLDER": "પ્રાપ્તકર્તા ઉમેરો",
+    "ADD_BANK_BUTTON": "તમારું બેંક ખાતું ઉમેરો",
+    "YOUR_ACCOUNTS": "તમારા ખાતાઓ",
+    "ADD_ACCOUNT": "ઉમેરો",
+    "NO_ACCOUNTS_MESSAGE": "તમારા બેંક ખાતાઓમાંથી એક ઉમેરો"
+  },
+  "ADD_ACCOUNT": {
+    "TITLE": "તમારું બેંક એકાઉન્ટ ઉમેરો",
+    "YOUR_ACCOUNTS": "તમારા ખાતાઓ",
+    "ADD": "ઉમેરો",
+    "ADD_BANK_ACCOUNT_TITLE": "તમારું બેંક એકાઉન્ટ ઉમેરો",
+    "CURRENCY": "ચલણ",
+    "ACCOUNT_BALANCE": "ખાતાનું સંતુલન",
+    "ACCOUNT_TYPE": "ખાતાનો પ્રકાર",
+    "CONFIRM": "પુષ્ટિ કરો",
+    "ADD_CUSTOM_ACCOUNT_TYPE":"તમારું કસ્ટમ એકાઉન્ટ પ્રકાર ઉમેરો",
+    "REQUIRED_FIELD": "આ ફીલ્ડ જરૂરી છે",
+    "ERROR_SELECT_ALL_FIELDS":  "કૃપા કરીને તમામ જરૂરી ફીલ્ડ પસંદ કરો"
+  },
+  "COLLABORATION": {
+    "TITLE": "સહયોગ",
+    "DESCRIPTION": "વપરાશકર્તાઓ સાથે સહયોગ કરો અને ખર્ચનું સંચાલન કરો",
+    "ADD_GROUP": "સમૂહ ઉમેરો"
+  },
+  "ADD_COLLABORATION": {
+    "ADD_GROUP": "સમૂહ ઉમેરો",
+    "GROUP_NAME": "સમૂહનું નામ",
+    "GROUP_NAME_PLACEHOLDER": "ઉદાહરણ: MERN",
+    "GROUP_NAME_REQUIRED": "સમૂહનું નામ જરૂરી છે",
+    "CREATE": "બનાવો"
+  },
+  "COLLABORATION_CARD": {
+    "CREATED_BY": "દ્વારા બનાવાયેલ",
+    "GROUP_MEMBERS": "સમૂહ સભ્યો",
+    "ADD_THRESHOLD": "થ્રેશોલ્ડ ઉમેરો",
+    "VIEW_THRESHOLD": "થ્રેશોલ્ડ જુઓ",
+    "ADD_MEMBERS": "સભ્યો ઉમેરો",
+    "THRESHOLDS_FOR": "માટે થ્રેશોલ્ડ",
+    "NO_THRESHOLDS_SET": "કોઈ થ્રેશોલ્ડ સેટ કરેલ નથી."
+  },
+  "ADD_THRESHOLD": {
+    "ADD_GROUP": "સમૂહ ઉમેરો",
+    "GROUP_NAME": "સમૂહનું નામ",
+    "CREATED_BY": "દ્વારા બનાવાયેલ",
+    "CREATE": "બનાવો",
+    "ADD_THRESHOLD": "સીમા ઉમેરો",
+    "VIEW_THRESHOLD": "સીમા જુઓ",
+    "ADD_MEMBERS": "સભ્યો ઉમેરો",
+    "THRESHOLDS_FOR": "{{name}} સીમાઓ માટેની",
+    "ADD_CATEGORY": "શ્રેણીનો પ્રકાર",
+    "ADD_CURRENCY": "ચલણનો પ્રકાર",
+    "ADD_AMOUNT": "રકમ ઉમેરો",
+    "NO_THRESHOLDS_SET": "કોઈ સીમાઓ નક્કી કરવામાં આવી નથી.",
+    "CANCEL": "રદ કરો",
+    "ADD": "ઉમેરો",
+    "AMOUNT_REQUIRED": "રકમ જરૂરી છે",
+    "CATEGORY_REQUIRED": "શ્રેણી જરૂરી છે",
+    "CURRENCY_REQUIRED": "રકમ જરૂરી છે"
+  },
+  "ADD_MEMBERS": {
+    "ADD": "ઉમેરો",
+    "CANCEL": "રદ કરો",
+    "ADD_MEMBERS": "સભ્યો ઉમેરો",
+    "ADDING": "ઉમેરાઈ રહ્યું છે..."
+  },
+  "REQUESTS": {
+    "APPROVAL_REQUESTS": "મંજૂરી વિનંતીઓ",
+    "ALL_REQUESTS": "બધી વિનંતીઓ",
+    "PENDING": "બાકી",
+    "APPROVED": "મંજૂર",
+    "REJECTED": "નકારવામાં આવેલ",
+    "NO_REQUESTS_FOUND": "કોઈ વિનંતી મળી નથી."
+  },
+
+  "TRANSACTIONS": {
+    "TITLE": "લેન-દેન",
+    "DESCRIPTION": "તમારી આવકની રસીદોને વ્યવસ્થિત રીતે ગોઠવો અને સરળ નાણાકીય વ્યવસ્થાપન સુનિશ્ચિત કરો.",
+    "ADD_TRANSACTION": "તમારું લેન-દેન ઉમેરો",
+    "ALL_ACCOUNTS": "બધા ખાતાઓ",
+    "MANAGE_TRANSACTIONS": "તમારા તમામ ખાતાઓમાં લેન-દેનની દેખરેખ અને વ્યવસ્થાપન કરો.",
+    "SELECT_DATE_RANGE": "તારીખ શ્રેણી પસંદ કરો",
+    "EXPORT": "નિકાસ કરો",
+    "TRANSACTION": "વ્યવહાર",
+    "AMOUNT": "રકમ",
+    "CURRENCY": "મુદ્રા",
+    "DATE": "તારીખ",
+    "DESCRIPTION_TEXT": "વર્ણન",
+    "CATEGORY": "શ્રેણી",
+    "ACCOUNT": "ખાતું",
+    "INCOME": "આવક",
+    "EXPENSE": "ખર્ચ",
+    "ALL": "બધું",
+    "SEARCH_TRANSACTION": "વ્યવહાર શોધો",
+    "SELECT_COLUMNS": "કૉલમ્સ પસંદ કરો",
+    "DELETE_TRANSACTION": "વ્યવહાર દૂર કરો",
+    "EDIT_TRANSACTION": "વ્યવહાર સંપાદિત કરો",
+    "PAGE": "પૃષ્ઠ",
+    "OF": "ની",
+    "PER_PAGE": "દર પૃષ્ઠ"
+  },
+  "ADD_TRANSACTION": {
+    "ADD_NEW_TRANSACTION": "નવું વ્યવહાર ઉમેરો",
+    "TO": "પ્રાપ્તકર્તા",
+    "SELECT_USER": "વપરાશકર્તા પસંદ કરો",
+    "AMOUNT": "રકમ",
+    "TRANSACTION_TYPE": "લેનદેન પ્રકાર",
+    "INCOME": "આવક",
+    "EXPENSE": "ખર્ચ",
+    "CURRENCY": "મુદ્રા",
+    "DESCRIPTION": "વર્ણન",
+    "ACCOUNT": "એકાઉન્ટ",
+    "SELECT_ACCOUNT": "એકાઉન્ટ પસંદ કરો",
+    "CATEGORY": "શ્રેણી",
+    "DATE": "તારીખ",
+    "CONFIRM": "પુષ્ટિ કરો"
+  },
+  "EDIT_TRANSACTION": {
+    "EDIT_TRANSACTION": "વ્યવહાર સંપાદિત કરો",
+    "TO": "પ્રાપ્તકર્તા",
+    "SELECT_USER": "વપરાશકર્તા પસંદ કરો",
+    "AMOUNT": "રકમ",
+    "TRANSACTION_TYPE": "લેનદેન પ્રકાર",
+    "INCOME": "આવક",
+    "EXPENSE": "ખર્ચ",
+    "DESCRIPTION": "વર્ણન",
+    "CATEGORY": "શ્રેણી",
+    "DATE": "તારીખ",
+    "CONFIRM": "પુષ્ટિ કરો"
+  },
+  "DELETE_TRANSACTION": {
+    "WARNING": "ચેતવણી",
+    "DELETE_CONFIRMATION": "શું તમે ખરેખર આ લેવડ-દેવડ કાઢી નાખવા માંગો છો?",
+    "DELETE": "કાઢી નાખો",
+    "CANCEL": "રદ કરો",
+    "SUCCESS": "સફળતા",
+    "DELETE_FAILED": "કાઢી શકાઈ નથી"
+  }
+}
